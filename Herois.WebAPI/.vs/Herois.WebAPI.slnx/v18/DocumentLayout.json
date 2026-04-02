@@ -1,0 +1,309 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\54470890855\\Desktop\\Coding Dojo\\Herois.WebAPI\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{ED2AD40F-4A8D-91DF-70DA-1E1239D5DE1D}|Herois.WebAPI.csproj|c:\\users\\54470890855\\desktop\\coding dojo\\herois.webapi\\controllers\\equipecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ED2AD40F-4A8D-91DF-70DA-1E1239D5DE1D}|Herois.WebAPI.csproj|solutionrelative:controllers\\equipecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ED2AD40F-4A8D-91DF-70DA-1E1239D5DE1D}|Herois.WebAPI.csproj|c:\\users\\54470890855\\desktop\\coding dojo\\herois.webapi\\bdcontextherois\\heroiscontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ED2AD40F-4A8D-91DF-70DA-1E1239D5DE1D}|Herois.WebAPI.csproj|solutionrelative:bdcontextherois\\heroiscontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ED2AD40F-4A8D-91DF-70DA-1E1239D5DE1D}|Herois.WebAPI.csproj|c:\\users\\54470890855\\desktop\\coding dojo\\herois.webapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ED2AD40F-4A8D-91DF-70DA-1E1239D5DE1D}|Herois.WebAPI.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ED2AD40F-4A8D-91DF-70DA-1E1239D5DE1D}|Herois.WebAPI.csproj|c:\\users\\54470890855\\desktop\\coding dojo\\herois.webapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{ED2AD40F-4A8D-91DF-70DA-1E1239D5DE1D}|Herois.WebAPI.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ED2AD40F-4A8D-91DF-70DA-1E1239D5DE1D}|Herois.WebAPI.csproj|c:\\users\\54470890855\\desktop\\coding dojo\\herois.webapi\\dto\\equipedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ED2AD40F-4A8D-91DF-70DA-1E1239D5DE1D}|Herois.WebAPI.csproj|solutionrelative:dto\\equipedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ED2AD40F-4A8D-91DF-70DA-1E1239D5DE1D}|Herois.WebAPI.csproj|c:\\users\\54470890855\\desktop\\coding dojo\\herois.webapi\\repositories\\missaorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ED2AD40F-4A8D-91DF-70DA-1E1239D5DE1D}|Herois.WebAPI.csproj|solutionrelative:repositories\\missaorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ED2AD40F-4A8D-91DF-70DA-1E1239D5DE1D}|Herois.WebAPI.csproj|c:\\users\\54470890855\\desktop\\coding dojo\\herois.webapi\\repositories\\heroirepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ED2AD40F-4A8D-91DF-70DA-1E1239D5DE1D}|Herois.WebAPI.csproj|solutionrelative:repositories\\heroirepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ED2AD40F-4A8D-91DF-70DA-1E1239D5DE1D}|Herois.WebAPI.csproj|c:\\users\\54470890855\\desktop\\coding dojo\\herois.webapi\\repositories\\equiperepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ED2AD40F-4A8D-91DF-70DA-1E1239D5DE1D}|Herois.WebAPI.csproj|solutionrelative:repositories\\equiperepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ED2AD40F-4A8D-91DF-70DA-1E1239D5DE1D}|Herois.WebAPI.csproj|c:\\users\\54470890855\\desktop\\coding dojo\\herois.webapi\\controllers\\missaocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ED2AD40F-4A8D-91DF-70DA-1E1239D5DE1D}|Herois.WebAPI.csproj|solutionrelative:controllers\\missaocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ED2AD40F-4A8D-91DF-70DA-1E1239D5DE1D}|Herois.WebAPI.csproj|c:\\users\\54470890855\\desktop\\coding dojo\\herois.webapi\\dto\\missaodto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ED2AD40F-4A8D-91DF-70DA-1E1239D5DE1D}|Herois.WebAPI.csproj|solutionrelative:dto\\missaodto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ED2AD40F-4A8D-91DF-70DA-1E1239D5DE1D}|Herois.WebAPI.csproj|c:\\users\\54470890855\\desktop\\coding dojo\\herois.webapi\\dto\\heroidto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ED2AD40F-4A8D-91DF-70DA-1E1239D5DE1D}|Herois.WebAPI.csproj|solutionrelative:dto\\heroidto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ED2AD40F-4A8D-91DF-70DA-1E1239D5DE1D}|Herois.WebAPI.csproj|c:\\users\\54470890855\\desktop\\coding dojo\\herois.webapi\\controllers\\heroicontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ED2AD40F-4A8D-91DF-70DA-1E1239D5DE1D}|Herois.WebAPI.csproj|solutionrelative:controllers\\heroicontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ED2AD40F-4A8D-91DF-70DA-1E1239D5DE1D}|Herois.WebAPI.csproj|c:\\users\\54470890855\\desktop\\coding dojo\\herois.webapi\\models\\missao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ED2AD40F-4A8D-91DF-70DA-1E1239D5DE1D}|Herois.WebAPI.csproj|solutionrelative:models\\missao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ED2AD40F-4A8D-91DF-70DA-1E1239D5DE1D}|Herois.WebAPI.csproj|c:\\users\\54470890855\\desktop\\coding dojo\\herois.webapi\\interfaces\\iheroirepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ED2AD40F-4A8D-91DF-70DA-1E1239D5DE1D}|Herois.WebAPI.csproj|solutionrelative:interfaces\\iheroirepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ED2AD40F-4A8D-91DF-70DA-1E1239D5DE1D}|Herois.WebAPI.csproj|c:\\users\\54470890855\\desktop\\coding dojo\\herois.webapi\\models\\heroi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ED2AD40F-4A8D-91DF-70DA-1E1239D5DE1D}|Herois.WebAPI.csproj|solutionrelative:models\\heroi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ED2AD40F-4A8D-91DF-70DA-1E1239D5DE1D}|Herois.WebAPI.csproj|c:\\users\\54470890855\\desktop\\coding dojo\\herois.webapi\\interfaces\\iequiperepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ED2AD40F-4A8D-91DF-70DA-1E1239D5DE1D}|Herois.WebAPI.csproj|solutionrelative:interfaces\\iequiperepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ED2AD40F-4A8D-91DF-70DA-1E1239D5DE1D}|Herois.WebAPI.csproj|c:\\users\\54470890855\\desktop\\coding dojo\\herois.webapi\\interfaces\\imissaorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ED2AD40F-4A8D-91DF-70DA-1E1239D5DE1D}|Herois.WebAPI.csproj|solutionrelative:interfaces\\imissaorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 821,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "HeroiRepository.cs",
+              "DocumentMoniker": "C:\\Users\\54470890855\\Desktop\\Coding Dojo\\Herois.WebAPI\\Repositories\\HeroiRepository.cs",
+              "RelativeDocumentMoniker": "Repositories\\HeroiRepository.cs",
+              "ToolTip": "C:\\Users\\54470890855\\Desktop\\Coding Dojo\\Herois.WebAPI\\Repositories\\HeroiRepository.cs",
+              "RelativeToolTip": "Repositories\\HeroiRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-02T11:44:09.754Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "MissaoRepository.cs",
+              "DocumentMoniker": "C:\\Users\\54470890855\\Desktop\\Coding Dojo\\Herois.WebAPI\\Repositories\\MissaoRepository.cs",
+              "RelativeDocumentMoniker": "Repositories\\MissaoRepository.cs",
+              "ToolTip": "C:\\Users\\54470890855\\Desktop\\Coding Dojo\\Herois.WebAPI\\Repositories\\MissaoRepository.cs",
+              "RelativeToolTip": "Repositories\\MissaoRepository.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAQwAcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-02T11:55:03.098Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\54470890855\\Desktop\\Coding Dojo\\Herois.WebAPI\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\54470890855\\Desktop\\Coding Dojo\\Herois.WebAPI\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABgAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-02T12:23:33.483Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\54470890855\\Desktop\\Coding Dojo\\Herois.WebAPI\\appsettings.json",
+              "RelativeDocumentMoniker": "appsettings.json",
+              "ToolTip": "C:\\Users\\54470890855\\Desktop\\Coding Dojo\\Herois.WebAPI\\appsettings.json",
+              "RelativeToolTip": "appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAABCAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-04-02T13:07:20.06Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "EquipeDTO.cs",
+              "DocumentMoniker": "C:\\Users\\54470890855\\Desktop\\Coding Dojo\\Herois.WebAPI\\DTO\\EquipeDTO.cs",
+              "RelativeDocumentMoniker": "DTO\\EquipeDTO.cs",
+              "ToolTip": "C:\\Users\\54470890855\\Desktop\\Coding Dojo\\Herois.WebAPI\\DTO\\EquipeDTO.cs",
+              "RelativeToolTip": "DTO\\EquipeDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-02T12:08:10.575Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "HeroisContext.cs",
+              "DocumentMoniker": "C:\\Users\\54470890855\\Desktop\\Coding Dojo\\Herois.WebAPI\\BdContextHerois\\HeroisContext.cs",
+              "RelativeDocumentMoniker": "BdContextHerois\\HeroisContext.cs",
+              "ToolTip": "C:\\Users\\54470890855\\Desktop\\Coding Dojo\\Herois.WebAPI\\BdContextHerois\\HeroisContext.cs",
+              "RelativeToolTip": "BdContextHerois\\HeroisContext.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAAwBQAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-02T12:28:19.231Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "EquipeController.cs",
+              "DocumentMoniker": "C:\\Users\\54470890855\\Desktop\\Coding Dojo\\Herois.WebAPI\\Controllers\\EquipeController.cs",
+              "RelativeDocumentMoniker": "Controllers\\EquipeController.cs",
+              "ToolTip": "C:\\Users\\54470890855\\Desktop\\Coding Dojo\\Herois.WebAPI\\Controllers\\EquipeController.cs",
+              "RelativeToolTip": "Controllers\\EquipeController.cs",
+              "ViewState": "AgIAACcAAAAAAAAAAAAuwDwAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-02T12:12:52.546Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "EquipeRepository.cs",
+              "DocumentMoniker": "C:\\Users\\54470890855\\Desktop\\Coding Dojo\\Herois.WebAPI\\Repositories\\EquipeRepository.cs",
+              "RelativeDocumentMoniker": "Repositories\\EquipeRepository.cs",
+              "ToolTip": "C:\\Users\\54470890855\\Desktop\\Coding Dojo\\Herois.WebAPI\\Repositories\\EquipeRepository.cs",
+              "RelativeToolTip": "Repositories\\EquipeRepository.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAQwA8AAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-02T11:50:08.436Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "HeroiDTO.cs",
+              "DocumentMoniker": "C:\\Users\\54470890855\\Desktop\\Coding Dojo\\Herois.WebAPI\\DTO\\HeroiDTO.cs",
+              "RelativeDocumentMoniker": "DTO\\HeroiDTO.cs",
+              "ToolTip": "C:\\Users\\54470890855\\Desktop\\Coding Dojo\\Herois.WebAPI\\DTO\\HeroiDTO.cs",
+              "RelativeToolTip": "DTO\\HeroiDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-02T12:04:40.324Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "MissaoDTO.cs",
+              "DocumentMoniker": "C:\\Users\\54470890855\\Desktop\\Coding Dojo\\Herois.WebAPI\\DTO\\MissaoDTO.cs",
+              "RelativeDocumentMoniker": "DTO\\MissaoDTO.cs",
+              "ToolTip": "C:\\Users\\54470890855\\Desktop\\Coding Dojo\\Herois.WebAPI\\DTO\\MissaoDTO.cs",
+              "RelativeToolTip": "DTO\\MissaoDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAA7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-02T12:09:51.652Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "MissaoController.cs",
+              "DocumentMoniker": "C:\\Users\\54470890855\\Desktop\\Coding Dojo\\Herois.WebAPI\\Controllers\\MissaoController.cs",
+              "RelativeDocumentMoniker": "Controllers\\MissaoController.cs",
+              "ToolTip": "C:\\Users\\54470890855\\Desktop\\Coding Dojo\\Herois.WebAPI\\Controllers\\MissaoController.cs",
+              "RelativeToolTip": "Controllers\\MissaoController.cs",
+              "ViewState": "AgIAAFEAAAAAAAAAAAAowFYAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-02T12:19:36.01Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "HeroiController.cs",
+              "DocumentMoniker": "C:\\Users\\54470890855\\Desktop\\Coding Dojo\\Herois.WebAPI\\Controllers\\HeroiController.cs",
+              "RelativeDocumentMoniker": "Controllers\\HeroiController.cs",
+              "ToolTip": "C:\\Users\\54470890855\\Desktop\\Coding Dojo\\Herois.WebAPI\\Controllers\\HeroiController.cs",
+              "RelativeToolTip": "Controllers\\HeroiController.cs",
+              "ViewState": "AgIAAE4AAAAAAAAAAAAowGUAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-02T12:00:26.83Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Missao.cs",
+              "DocumentMoniker": "C:\\Users\\54470890855\\Desktop\\Coding Dojo\\Herois.WebAPI\\Models\\Missao.cs",
+              "RelativeDocumentMoniker": "Models\\Missao.cs",
+              "ToolTip": "C:\\Users\\54470890855\\Desktop\\Coding Dojo\\Herois.WebAPI\\Models\\Missao.cs",
+              "RelativeToolTip": "Models\\Missao.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAIBJwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-02T11:56:45.651Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "IHeroiRepository.cs",
+              "DocumentMoniker": "C:\\Users\\54470890855\\Desktop\\Coding Dojo\\Herois.WebAPI\\Interfaces\\IHeroiRepository.cs",
+              "RelativeDocumentMoniker": "Interfaces\\IHeroiRepository.cs",
+              "ToolTip": "C:\\Users\\54470890855\\Desktop\\Coding Dojo\\Herois.WebAPI\\Interfaces\\IHeroiRepository.cs",
+              "RelativeToolTip": "Interfaces\\IHeroiRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-02T11:39:46.454Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Heroi.cs",
+              "DocumentMoniker": "C:\\Users\\54470890855\\Desktop\\Coding Dojo\\Herois.WebAPI\\Models\\Heroi.cs",
+              "RelativeDocumentMoniker": "Models\\Heroi.cs",
+              "ToolTip": "C:\\Users\\54470890855\\Desktop\\Coding Dojo\\Herois.WebAPI\\Models\\Heroi.cs",
+              "RelativeToolTip": "Models\\Heroi.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAIBJwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-02T11:48:59.843Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "IEquipeRepository.cs",
+              "DocumentMoniker": "C:\\Users\\54470890855\\Desktop\\Coding Dojo\\Herois.WebAPI\\Interfaces\\IEquipeRepository.cs",
+              "RelativeDocumentMoniker": "Interfaces\\IEquipeRepository.cs",
+              "ToolTip": "C:\\Users\\54470890855\\Desktop\\Coding Dojo\\Herois.WebAPI\\Interfaces\\IEquipeRepository.cs",
+              "RelativeToolTip": "Interfaces\\IEquipeRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-02T11:43:10.954Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "IMissaoRepository.cs",
+              "DocumentMoniker": "C:\\Users\\54470890855\\Desktop\\Coding Dojo\\Herois.WebAPI\\Interfaces\\IMissaoRepository.cs",
+              "RelativeDocumentMoniker": "Interfaces\\IMissaoRepository.cs",
+              "ToolTip": "C:\\Users\\54470890855\\Desktop\\Coding Dojo\\Herois.WebAPI\\Interfaces\\IMissaoRepository.cs",
+              "RelativeToolTip": "Interfaces\\IMissaoRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-02T11:42:00.975Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
